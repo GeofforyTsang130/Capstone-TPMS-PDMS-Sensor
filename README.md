@@ -45,9 +45,9 @@ flowchart LR
 Representative optical microscopy images of the porous PDMS samples (full image set available in [`data/microscopy/`](data/microscopy/)).  
 多孔 PDMS 样品的代表性光学显微镜图像（完整图像集可在 [`data/microscopy/`](data/microscopy/) 中找到）：
 
-| 5× Magnification 5倍放大 | 10× Magnification 10倍放大 |
+| Sample W (10×) | Sample 1 |
 | :---: | :---: |
-| ![5x Microscopy](data/microscopy/j%205x%20hao-1.jpg) | ![10x Microscopy](data/microscopy/j%2010x%20hao-1.jpg) |
+| ![Sample W 10x](data/microscopy/sample%20w%20-1-10x.jpg) | ![Sample 1](data/microscopy/sample1.jpg) |
 
 ---
 
